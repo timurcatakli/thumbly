@@ -11,7 +11,7 @@ dependencies = ["httpx>=0.28,<1"]
 thumbly-sdk = "thumbly_sdk.cli:main"
 
 [dependency-groups]
-dev = ["pytest>=8,<10", "ruff>=0.12,<1", "ty>=0.0.84,<1"]
+dev = ["pytest>=8,<10", "ruff>=0.12,<1", "ty>=0.0.84,<2"]
 
 [build-system]
 requires = ["hatchling"]
